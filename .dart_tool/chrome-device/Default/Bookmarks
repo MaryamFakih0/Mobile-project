@@ -1,0 +1,149 @@
+{
+   "checksum": "72815c969ad335c44eac3ecf7d737f09",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "children": [ {
+               "date_added": "13392933952471122",
+               "date_last_used": "0",
+               "guid": "09d969f1-e37c-4328-9bfd-62fcd6aac2ad",
+               "id": "7",
+               "name": "Home",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://classroom.google.com/",
+               "visit_count": 0
+            }, {
+               "date_added": "13392933952481636",
+               "date_last_used": "0",
+               "guid": "345e8cef-92c6-42ab-82e9-081346769704",
+               "id": "8",
+               "name": "CSCI390 - Rabia Amro Spring 2025 - B TTH 12:30",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://classroom.google.com/u/1/c/NzU0ODY4NjE0NjQ2",
+               "visit_count": 0
+            }, {
+               "date_added": "13392933952481788",
+               "date_last_used": "0",
+               "guid": "50c2f0d4-7957-4447-b6fa-5de6c69546e1",
+               "id": "9",
+               "name": "xampp - Search",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://www.bing.com/search?q=xampp&filters=ufn%3a%22XAMPP%22+sid%3a%226995a82e-44f6-834b-fc50-cf09097c756c%22&asbe=LT&form=WNSGPH&qs=MB&cvid=691e1a82e5014e539ffabfac76a075f1&pq=xam&cc=LB&setlang=en-US&nclid=445FBA4A92ACDED491B9ED37AD3C0AEE&ts=1748459989636&wsso=Moderate",
+               "visit_count": 0
+            }, {
+               "date_added": "13392933952511596",
+               "date_last_used": "0",
+               "guid": "55125965-0c7e-448a-aeec-c4c891a7a409",
+               "id": "10",
+               "name": "XAMPP download | SourceForge.net",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://sourceforge.net/projects/xampp/",
+               "visit_count": 0
+            }, {
+               "date_added": "13392933952511715",
+               "date_last_used": "0",
+               "guid": "45fa5cc3-42fc-498d-8670-980bc67d1f46",
+               "id": "11",
+               "name": "XAMPP Download Success",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://www.apachefriends.org/download_success.html",
+               "visit_count": 0
+            } ],
+            "date_added": "13392933952246931",
+            "date_last_used": "0",
+            "date_modified": "13392933952511715",
+            "guid": "c21cc86e-7a2b-45c8-b4cc-44d2ed06a626",
+            "id": "6",
+            "name": "z[prjgfdrhor ikhkkkfhohptffhhpoihiihhkithophthokihfiohpihoiohoiff opdfifogfipoh999fttttttttttooooooooooooooooooooooooo..............................",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "date_added": "13392949225701852",
+            "date_last_used": "13393581390910817",
+            "guid": "57d881b3-4929-4d95-a928-e359ed47447b",
+            "id": "12",
+            "name": "index-1.php - Workspace - Visual Studio Code",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://vscode.dev/",
+            "visit_count": 0
+         }, {
+            "date_added": "13393532352513086",
+            "date_last_used": "0",
+            "guid": "bc2e0170-1c0c-4f4a-94cc-daa7e25650a5",
+            "id": "13",
+            "name": "Google Meet - Calling",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://meet.google.com/calling/",
+            "visit_count": 0
+         }, {
+            "date_added": "13393532418361527",
+            "date_last_used": "13412020096149507",
+            "guid": "f04f1401-2caf-46dc-af91-654459115dbf",
+            "id": "14",
+            "name": "classroom",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://classroom.google.com/u/1/",
+            "visit_count": 7
+         }, {
+            "date_added": "13398797812835806",
+            "date_last_used": "13412049008919957",
+            "guid": "3b076f30-3ec9-4fa8-bdd9-e4189c62006b",
+            "id": "15",
+            "name": "Inbox (984) - mariamahmadfakih2004@gmail.com - Gmail",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://mail.google.com/mail/u/0/?hl=en#inbox",
+            "visit_count": 13
+         } ],
+         "date_added": "13412196025269606",
+         "date_last_used": "0",
+         "date_modified": "13398797812835806",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13412196025269606",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13412196025269606",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CjEKDgiIgQISCPxjtIubAQAAEgAqGGF0Q0NLbVV2MTdBN2hTaEVraXVpVHc9PUgDoAYHEq0BCA8SqAEKHE1EYTNYOGVjU3VjUTlkMGQ1Qy9WWWpTNUwvST0SJDNiMDc2ZjMwLTNlYzktNGZhOC1iZGQ5LWU0MTg5YzYyMDA2YhgAIAAoADD7x9HduDM46tL8roczQOrS/K6HM0ocenJVaWF3L0U5VlZsOUlCRVFidnZzL29zeWJjPVofIh33ekFpNkhzT2U1TThnNjJiQ0VoSzdzbEJ1TkhBPWUiOZg2wj4CYAUSrQEICxKoAQocTnNHaEIrUFlFNFY4TTQvbjBSQlRKRHVuMnljPRIkNDVmYTVjYzMtNDJmYy00OThkLTg2NzAtOTgwYmM2N2QxZjQ2GAAgACgAMKH4kriFMzjAhpO4hTNAwIaTuIUzShxzd0RsSXRxUlEvMUZubS90UStYdTR5bWJaeEk9Wh8iHfRSU2tRaXNyWFVLRmJ3RnowSDdYNDZ0WHNBa009ZboGGCzCPgJgBRKtAQgNEqgBChxrVzZTaWl1RlgzZ1h5dENYLzBvRkdKSVVSck09EiRiYzJlMDE3MC0xYzBjLTRmNGEtOTRjYy1kYWE3ZTI1NjUwYTUYACAAKAAwno/bhqwzOJqHk7iFM0Cah5O4hTNKHEVxcXU2VHJwZ2pHTDVuQkxJVU1uNlEweURmdz1aHyId3WVBTTF3NDNyRi94ejZRYmJqeEdWVjA2c0orcz1l9CL1G8I+AmAFEq0BCAwSqAEKHHFxTmlEQzcxQ1pYZzUxUEU0SlM0SlFwczZ2cz0SJDU3ZDg4MWIzLTQ5MjktNGQ5NS1hOTI4LWUzNTllZDQ3NDQ3YhgAIAAoADCdj9uGrDM4+IaTuIUzQPiGk7iFM0ocZzkraFFNUWRRODY1UmF2YkVMeWtSMHRYa2VFPVofIh27dUpEOVV4S2pwZkF3YzJHczJMZGtXQTZBbUpJPWXJ8mVdwj4CYAUSjgEIAhKJAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkZDAwYWQ4MzEtNmRmMS01YzA5LWJjYmItZTMzZjBmNTY4MzVjGAAgACgAMKWskriFMziPtJK4hTNAj7SSuIUzShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9WgBlAAAAAMI+AmAAEq0BCAoSqAEKHGlwZmR4QjZOeCtIRXJUUnB1aWVXVWR6VDg5VT0SJDU1MTI1OTY1LTBjN2UtNDQ4YS1hZWVjLWM0Yzg5MWE3YTQwORgAIAAoADCg+JK4hTM4o4aTuIUzQKOGk7iFM0ocOW45bkJjVG5IZEk4Zko4UlpJWkR2ZlR1OUZFPVofIh3peUxxWkk5VmRKL21GM2dqbHhQOWtjWU4raWxRPWUVpABKwj4CYAUSrQEICRKoAQocUWlvVkJSTGR4bWZuNmFPSWhKcDh1bEFialhBPRIkNTBjMmYwZDQtNzk1Ny00NDQ3LWI2ZmEtNWRlNmM2OTU0NmUxGAAgACgAMPjYyoisMziIhpO4hTNAiIaTuIUzShxZd1hKWTJoa3VBY0E5N1R5bGM5a0dGR0t0ZE09Wh8iHdNyL3dvUDdqcGRBeFBsa2ZaeDZZRVJBdUcvS1k9ZXsePabCPgJgBRKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQ0MDQwMTlhYS0xYzhiLTVjYzEtYmIyMy04ZjgyM2U4ZDZlNmMYACAAKAAwqqySuIUzOPG0kriFM0DxtJK4hTNKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAASrAEIBxKnAQocYmlhaUROSW9xWkJNL0lKVmtSVHhrcVJURFcwPRIkMDlkOTY5ZjEtZTM3Yy00MzI4LTliZmQtNjJmY2Q2YWFjMmFkGAAgACgAML71hay4MzjGhZO4hTNAxoWTuIUzShx3bStuaVhRK0dYL0tsaVhBcXRiKyt4Q25xbGM9Wh4iHE5kcFIyYUdPZTZIS0txLy9QTkNrKzhSQ0RHWT1lugmiYMI+AmAFEq0BCAgSqAEKHHVzdWhBczh6aUMwcmtIYjRVVmdBYnhtVEJrcz0SJDM0NWU4Y2VmLTkyYzYtNDJhYi04MmU5LTA4MTM0Njc2OTcwNBgAIAAoADDqw/P4hTM45IWTuIUzQOSFk7iFM0ocQUtrbkdlQUJWYXNjNzh1SkRMdXJVbUI3QVNrPVofIh2nNDd5Nk51QjEyTENKYzRtUkNJS3dOL05zQndJPWWejtBBwj4CYAUSrQEIDhKoAQoceC9hdmlreWRNbTM3VjdqZHA0Q0Z5OTE0RzJBPRIkZjA0ZjE0MDEtMmNhZi00NmRjLWFmOTEtNjU0NDU5MTE1ZGJmGAAgACgAML7T7M+4MzjchpO4hTNA3IaTuIUzShxiUXE4Y2g5VU9GeHArYXozUUN6Skw3cjhkUVE9Wh8iHe55ZmJQNEZXcFVSZ2tUOVJyTFc1Q3ppN01WY2M9ZboJomDCPgJgBRKOAQgBEokBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9EiRkOTM0YmQwOC1iMmQxLTU5ZWUtOGQ5My1kN2RhY2RhMWIzZDMYACAAKAAwpKySuIUzONuzkriFM0Dbs5K4hTNKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAwj4CYAASrAEIBhKnAQoccUt2WnlTaGIza0wvdTgrSGdUc2poNUJSWW1BPRIkYzIxY2M4NmUtN2EyYi00NWM4LWI0Y2MtNDRkMmVkMDZhNjI2GAAgACgAMJz4kriFMzikhZO4hTNApIWTuIUzShxmYndOV1hVVlg2OHpzaUN6YU15eFFpOG0zRFk9Wh4iHHdPQnNwcmRwSW9LRU51TmROL2RiZVNvRWhKUT1lAAAAAMI+AmAAMAA4AA==",
+   "version": 1
+}
